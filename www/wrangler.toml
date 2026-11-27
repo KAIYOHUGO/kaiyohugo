@@ -1,0 +1,8 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "www"
+upload_source_maps = false
+# Set this to today's date
+compatibility_date = "2026-11-30"
+
+[assets]
+directory = "./public"

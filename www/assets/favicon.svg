@@ -1,0 +1,35 @@
+<svg width="351" height="351" viewBox="0 0 351 351" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_1_3)">
+<rect width="351" height="351" rx="12" fill="#1E1E1E"/>
+<g filter="url(#filter0_dd_1_3)">
+<use xlink:href="#stroke0_1_3" fill="white"/>
+<mask id="stroke1_1_3" maskUnits="userSpaceOnUse" x="15" y="21" width="335" height="215" fill="black">
+<rect fill="white" x="15" y="21" width="335" height="215"/>
+<use xlink:href="#stroke0_1_3"/>
+</mask>
+<path d="M25.7861 223V59.5H43.5361V132.25H189.286V150H43.5361V223H25.7861ZM324.751 225.5C312.501 225.5 306.001 220 300.751 205.25L282.501 154C278.251 142 272.001 124 270.001 114.25H269.001C266.001 126 260.751 139.75 255.251 152.75L224.751 223H202.001L259.751 91.5L253.001 72.75C247.751 58.5 243.001 49.75 228.751 49.75C222.751 49.75 218.251 50.5 214.751 51.25V33.5C219.251 32.5 225.251 31.5 231.251 31.5C257.001 31.5 265.501 44.75 275.751 73.5L319.001 194C322.251 203.25 325.751 207.5 331.501 207.5C334.001 207.5 337.251 206.75 339.001 206.25V222.5C335.251 224.25 330.501 225.5 324.751 225.5Z" stroke-width="20" stroke="white" mask="url(#stroke1_1_3)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dd_1_3" x="15.7861" y="21.5" width="357.215" height="298" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="20" dy="80"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.309804 0 0 0 0 0.309804 0 0 0 0 0.309804 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_3"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="10" dy="40"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.509804 0 0 0 0 0.509804 0 0 0 0 0.509804 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_1_3" result="effect2_dropShadow_1_3"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_1_3" result="shape"/>
+</filter>
+<clipPath id="clip0_1_3">
+<rect width="351" height="351" rx="12" fill="white"/>
+</clipPath>
+<path id="stroke0_1_3" d="M25.7861 223V59.5H43.5361V132.25H189.286V150H43.5361V223H25.7861ZM324.751 225.5C312.501 225.5 306.001 220 300.751 205.25L282.501 154C278.251 142 272.001 124 270.001 114.25H269.001C266.001 126 260.751 139.75 255.251 152.75L224.751 223H202.001L259.751 91.5L253.001 72.75C247.751 58.5 243.001 49.75 228.751 49.75C222.751 49.75 218.251 50.5 214.751 51.25V33.5C219.251 32.5 225.251 31.5 231.251 31.5C257.001 31.5 265.501 44.75 275.751 73.5L319.001 194C322.251 203.25 325.751 207.5 331.501 207.5C334.001 207.5 337.251 206.75 339.001 206.25V222.5C335.251 224.25 330.501 225.5 324.751 225.5Z"/>
+</defs>
+</svg>
